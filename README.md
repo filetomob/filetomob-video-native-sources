@@ -4,7 +4,11 @@ Corresponding sources, modifications, licences and rebuilding materials for the 
 
 ## Download the complete source kit
 
-Open [Releases](https://github.com/filetomob/filetomob-video-native-sources/releases) and download **Filetomob-Video-Native-Sources-and-Relinking.tar.gz** from the release's **Assets** section. The automatic GitHub source ZIP and tarball contain this documentation repository only, not the complete library kit.
+Open [Releases](https://github.com/filetomob/filetomob-video-native-sources/releases). Download all **nine** assets named `Filetomob-Video-Native-Sources-and-Relinking.tar.gz.part001` through `.part009`, plus `Join-Source-Kit.py`, into one directory. The split files preserve the exact original archive bytes.
+
+Run `python3 Join-Source-Kit.py` (Windows: `py -3 Join-Source-Kit.py` or `python Join-Source-Kit.py`). The helper uses only the Python 3 standard library, validates every part and the combined SHA-256, and creates `Filetomob-Video-Native-Sources-and-Relinking.tar.gz` without overwriting an existing output. Extract the combined archive; do not extract individual parts. `SHA256SUMS.parts.txt` and `PARTS-MANIFEST.json` provide per-part verification data.
+
+The automatic GitHub source ZIP and tarball contain this documentation repository only, not the complete library kit.
 
 Native profile: **3.7.8-ft1** (LibVLC SDK 3.7.8 / VLC 3.0.25).
 
